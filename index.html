@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Anniversary Celebration</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+
+    body{
+        font-family:'Poppins',sans-serif;
+        background:linear-gradient(180deg,#fff7f8,#ffe9ef,#fff7f8);
+        color:#6e4b58;
+        overflow-x:hidden;
+    }
+
+    /* Floating stickers */
+    .sticker{
+        position:fixed;
+        font-size:28px;
+        opacity:0.35;
+        animation:float 8s ease-in-out infinite;
+        pointer-events:none;
+        z-index:1;
+    }
+
+    .s1{top:10%; left:5%;}
+    .s2{top:30%; right:8%; animation-delay:2s;}
+    .s3{bottom:20%; left:10%; animation-delay:4s;}
+    .s4{bottom:12%; right:12%; animation-delay:1s;}
+
+    @keyframes float{
+        0%,100%{
+            transform:translateY(0px) rotate(0deg);
+        }
+        50%{
+            transform:translateY(-20px) rotate(10deg);
+        }
+    }
+
+    /* Hero */
+    .hero{
+        min-height:100vh;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        text-align:center;
+        padding:40px 20px;
+        position:relative;
+        z-index:2;
+    }
+
+    .hero-card{
+        background:rgba(255,255,255,0.7);
+        backdrop-filter:blur(10px);
+        border:1px solid rgba(255,255,255,0.8);
+        border-radius:35px;
+        padding:50px 35px;
+        max-width:700px;
+        box-shadow:0 15px 40px rgba(255,182,193,0.25);
+    }
+
+    .hero h1{
+        font-family:'Playfair Display',serif;
+        font-size:3rem;
+        color:#d87b92;
+        margin-bottom:10px;
+    }
+
+    .hero h2{
+        font-weight:400;
+        font-size:1.2rem;
+        margin-bottom:25px;
+    }
+
+    .hero p{
+        line-height:1.8;
+        color:#7d5f69;
+    }
+
+    /* Timeline Gallery */
+    .section{
+        padding:80px 20px;
+        position:relative;
+        z-index:2;
+    }
+
+    .section-title{
+        text-align:center;
+        font-family:'Playfair Display',serif;
+        color:#d87b92;
+        font-size:2.4rem;
+        margin-bottom:50px;
+    }
+
+    .gallery{
+        max-width:1100px;
+        margin:auto;
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+        gap:35px;
+    }
+
+    .memory-card{
+        position:relative;
+        background:white;
+        border-radius:25px;
+        overflow:hidden;
+        padding:15px;
+        box-shadow:0 10px 25px rgba(232,165,184,0.2);
+        transition:0.4s;
+    }
+
+    .memory-card:hover{
+        transform:translateY(-10px) rotate(-1deg);
+    }
+
+    .memory-card img{
+        width:100%;
+        height:300px;
+        object-fit:cover;
+        border-radius:18px;
+    }
+
+    .memory-content{
+        padding:18px 10px 10px;
+    }
+
+    .memory-content h3{
+        color:#d87b92;
+        margin-bottom:10px;
+    }
+
+    .memory-content p{
+        font-size:0.95rem;
+        line-height:1.6;
+    }
+
+    .photo-sticker{
+        position:absolute;
+        top:20px;
+        right:20px;
+        background:#fff;
+        border-radius:50%;
+        width:50px;
+        height:50px;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        font-size:22px;
+    }
+
+    /* Love Letter */
+    .letter{
+        max-width:850px;
+        margin:auto;
+        background:rgba(255,255,255,0.75);
+        backdrop-filter:blur(8px);
+        border-radius:30px;
+        padding:50px;
+        text-align:center;
+        box-shadow:0 15px 40px rgba(232,165,184,0.2);
+    }
+
+    .letter p{
+        line-height:2;
+        font-size:1.05rem;
+    }
+
+    /* Footer */
+    footer{
+        text-align:center;
+        padding:50px 20px;
+        color:#9d7b87;
+    }
+
+    .heart{
+        color:#e9869d;
+    }
+
+    @media(max-width:768px){
+        .hero h1{
+            font-size:2.3rem;
+        }
+
+        .hero-card{
+            padding:40px 25px;
+        }
+
+        .letter{
+            padding:35px 25px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Floating Stickers -->
+<div class="sticker s1">🎀</div>
+<div class="sticker s2">💗</div>
+<div class="sticker s3">🧸</div>
+<div class="sticker s4">🌷</div>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-card">
+        <h1>Happy Wedding Anniversary</h1>
+
+        <!-- Change the names below -->
+        <h2>Celebrating the Beautiful Journey of<br><strong>Biju Acha & Ampi Amma💕💕</strong></h2>
+
+        <p>
+            Every love story is beautiful, but yours is our favorite.
+            Through laughter, adventures, challenges, and countless cherished moments,
+            you've built a lifetime of memories together.
+            Here's to celebrating your endless love and many more years of happiness.
+        </p>
+    </div>
+</section>
+
+<!-- Memories Gallery -->
+<section class="section">
+    <h2 class="section-title">Our Beautiful Memories</h2>
+
+    <div class="gallery">
+
+        <!-- Photo 1 -->
+        <div class="memory-card">
+            <div class="photo-sticker">💕</div>
+
+            <!-- Replace image URL -->
+            <img src="photo1.png" alt="Memory 1">
+
+            <div class="memory-content">
+                <h3>Where It All Began</h3>
+                <p>
+                    The day two hearts found each other and started
+                    writing a story that would last forever.
+                </p>
+            </div>
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="memory-card">
+            <div class="photo-sticker">🌸</div>
+
+            <img src="photo2.jpeg" alt="Memory 2">
+
+            <div class="memory-content">
+                <h3>Adventures Together</h3>
+                <p>
+                    Every journey became more meaningful simply because
+                    it was shared side by side.
+                </p>
+            </div>
+        </div>
+
+        <!-- Photo 3 -->
+        <div class="memory-card">
+            <div class="photo-sticker">🫶</div>
+
+            <img src="photo3.png" alt="Memory 3">
+
+            <div class="memory-content">
+                <h3>Moments of Joy</h3>
+                <p>
+                    Smiles, laughter, and little moments that became
+                    treasured memories.
+                </p>
+            </div>
+        </div>
+
+        <!-- Photo 4 -->
+        <div class="memory-card">
+            <div class="photo-sticker">✨</div>
+
+            <img src="photo4.jpeg.jpeg" alt="Memory 4">
+
+            <div class="memory-content">
+                <h3>Still Falling in Love</h3>
+                <p>
+                    Years may pass, but the sparkle in your eyes remains the same.
+                    In every glance, every laugh, and every gentle touch,
+                    your love continues to tell the most beautiful story.
+                </p>
+            </div>
+        </div>
+    
+        <!-- Photo 5 -->
+        <div class="memory-card">
+            <div class="photo-sticker">✨</div>
+
+            <img src="photo6.jpeg" alt="Memory 5">
+
+            <div class="memory-content">
+                <h3>Wrapped in Love</h3>
+                <p>
+                    Beneath the quiet night and countless stars, they found their favorite place—
+                    in each other's arms. Years have passed, but the comfort of this embrace
+                    still feels like home.
+                </p>
+            </div>
+        </div>
+
+        <!-- Photo 6 -->
+        <div class="memory-card">
+            <div class="photo-sticker">✨</div>
+
+            <img src="photo5.jpeg" alt="Memory 6">
+
+            <div class="memory-content">
+                <h3>Our Happy Place</h3>
+                <p>
+                    Love isn't only found in grand celebrations—it's hidden in shared smiles,
+                    simple conversations, and the joy of being together. Every ordinary moment
+                    with you becomes extraordinary.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Love Letter -->
+<section class="section">
+    <div class="letter">
+
+        <h2 class="section-title" style="margin-bottom:25px;">
+            A Little Love Note 💌
+        </h2>
+
+        <p>
+            "Love is not measured by the number of years spent together,
+            but by the countless moments that make those years unforgettable.
+            May your hearts continue to bloom with kindness,
+            understanding, and endless affection.
+            Happy Anniversary to a couple whose love inspires everyone around them."
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    Made with <span class="heart">♥</span> for a beautiful celebration.
+</footer>
+
+</body>
+</html>
